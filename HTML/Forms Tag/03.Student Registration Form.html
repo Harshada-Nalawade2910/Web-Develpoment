@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Form Tags</title>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form>
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" minlength="8">
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" min="18" max="60">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        <label>Skills:</label>
+        <input type="text" list="skills">
+
+        <datalist id="skills">
+            <option value="HTML">
+            <option value="CSS">
+            <option value="JavaScript">
+            <option value="Bootstrap">
+        </datalist>
+        <br><br>
+
+        <label>City:</label>
+        <select>
+            <optgroup label="Maharashtra">
+                <option>Pune</option>
+                <option>Mumbai</option>
+                <option>Karad</option>
+            </optgroup>
+        </select>
+        <br><br>
+
+        <label>About Yourself:</label>
+        <textarea rows="4" cols="30"></textarea>
+        <br><br>
+
+        <label>Upload Resume:</label>
+        <input type="file" accept=".pdf,.doc,.docx">
+        <br><br>
+
+        <input type="checkbox" required>
+        I accept the terms and conditions.
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </fieldset>
+
+</form>
+
+</body>
+</html>
